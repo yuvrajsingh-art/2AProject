@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+.main {
+    background-image: url("backraounsd/ecourse-template-grad-bg\ \(2\).svg");
+    height: max-content;
+}
+
+.seco {
+    justify-content: center;
+    width: 100%;
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+
+.display-1 {
+    font-weight: 700 !important;
+}
+.w{
+    width: 100%;
+}
+
+.con {
+    width: 40vw;
+    /* height: 60vh; */
+}
+
+.img12 {
+    /* width: max-content; */
+    border-radius: 25px;
+}
+
+.main1div {
+    margin-top: 30%;
+    height: 40vh;
+}
+
+.tinbis {
+    font-weight: 500 !important;
+    font-size: 60px;
+}
+
+.d-show {
+    display: none;
+}
+
+.main2 {
+    height: 100vh;
+    background-image: url("backraounsd/ecourse-template-courses-sample-video-img-bg.jpg");
+}
+
+.color1 {
+    background-color: rgba(0, 0, 0, 0.8);
+    height: 100vh;
+}
+
+.pe {
+    width: 80%;
+}
+
+.container2 {
+    height: 100vh;
+}
+
+.main5 {
+    background-image: url("backraounsd/ecourse-template-grad-bg\ \(2\).svg");
+}
+.p1 {
+    width: 60%;
+}
+
+.hu {
+    border: 2px solid rgb(255, 250, 108);
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+
+.ge {
+    border: 1px solid rgb(168, 164, 164);
+}
+
+.main6 {
+    background-color: rgb(252, 248, 233);
+}
+
+.main7 {
+    background-color: #FFD43B
+}
+
+.main8 {
+    background-color: rgba(0, 0, 0);
+}
+
+.main9 {
+    background-color: rgba(0, 0, 0);
+}
+
+@media (max-width: 991.98px) {
+    .seco {
+        padding-bottom: 100px;
+    }
+
+    .asdf {
+        text-align: start !important;
+
+    }
+
+    .p1 {
+        width: 100%;
+    }
+}
+
+@media(max-width: 768.98px) {
+    .seco {
+        text-align: center;
+    }
+
+    .d-show {
+        display: block !important;
+    }
+
+    .df {
+
+        justify-content: start;
+
+    }
+
+    .jh {
+        width: 100%;
+    }
+
+    .hd {
+        display: flex;
+        justify-content: center;
+    }
+}
+
+@media(max-width:990px) {
+    .d-show {
+        display: block !important;
+    }
+
+    .mai {
+        text-align: center;
+    }
+
+    .main2div {
+
+        padding-top: 20%;
+    }
+
+    .main2 {
+        width: 100vw;
+    }
+}
+
+#border-set {
+    height: 250px;
+    border-bottom: 2px solid black;
+}
